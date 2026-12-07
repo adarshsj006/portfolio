@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adarsh Shanty – Videographer & Video Editor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#ECEEF0;--card:#F8F9FA;--ink:#12161C;--muted:#566070;--line:#C6CCD3;--accent:#2457D6;--accent-ink:#FFFFFF;--frame:#12161C;--frame-text:#F2F4F6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0F1318;--card:#161B22;--ink:#ECEFF2;--muted:#9AA4AF;--line:#2A323B;--accent:#7FA2FF;--accent-ink:#0F1318;--frame:#1A2028;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0F1318;--card:#161B22;--ink:#ECEFF2;--muted:#9AA4AF;--line:#2A323B;--accent:#7FA2FF;--accent-ink:#0F1318;--frame:#1A2028;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Inter Tight",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.65}
+main{max-width:1040px;margin:0 auto;padding:0 24px 48px}
+h1,h2,h3{font-family:"Bricolage Grotesque","Inter Tight",system-ui,sans-serif;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(46px,10vw,104px);line-height:.96;font-weight:700}
+h2{font-size:clamp(28px,4.4vw,40px);font-weight:700;line-height:1.1}
+h3{font-size:19px;font-weight:500}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid var(--line);font-size:15px}
+nav .mark{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{color:var(--muted);text-decoration:none}
+nav ul a:hover{color:var(--ink)}
+.hero{position:relative;margin:56px 0 0;padding:44px 0 52px}
+.hero::before,.hero::after{content:"";position:absolute;width:34px;height:34px;border:3px solid var(--accent)}
+.hero::before{top:0;left:-14px;border-right:0;border-bottom:0}
+.hero::after{bottom:0;right:-14px;border-left:0;border-top:0}
+.role{font-size:clamp(19px,2.6vw,26px);color:var(--muted);margin:22px 0 0;max-width:34ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:34px 0 0}
+.btn{display:inline-block;padding:13px 22px;border-radius:6px;text-decoration:none;font-weight:500;font-size:16px;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent);background:transparent}
+.btn:hover{filter:brightness(1.08)}
+section{margin-top:84px}
+.lede{color:var(--muted);margin:12px 0 30px;max-width:58ch}
+.about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:start}
+.about p{margin:0 0 16px;max-width:60ch}
+.facts{margin:0;border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0;text-align:right}
+.reel{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:34px;align-items:start}
+.cut{display:block;text-decoration:none;color:var(--ink)}
+.frame{position:relative;background:var(--frame);color:var(--frame-text);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;padding:16px;text-align:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cut:hover .play,.cut:focus-visible .play{transform:scale(1.1)}
+.cut:focus-visible{outline:2px solid var(--accent);outline-offset:6px}
+.v916{aspect-ratio:9/16;max-width:300px}
+.v169{aspect-ratio:16/9}
+.frame::before,.frame::after{content:"";position:absolute;width:18px;height:18px;border:2px solid var(--accent)}
+.frame::before{top:-8px;left:-8px;border-right:0;border-bottom:0}
+.frame::after{bottom:-8px;right:-8px;border-left:0;border-top:0}
+.play{position:relative;width:68px;height:68px;border-radius:50%;background:var(--accent);transition:transform .2s;-webkit-print-color-adjust:exact;print-color-adjust:exact}.play::after{content:"";position:absolute;left:27px;top:21px;border-left:21px solid var(--accent-ink);border-top:13px solid transparent;border-bottom:13px solid transparent}
+.watch{font-size:15px;font-weight:500}.watch::after{content:"Adarsh Shanty";display:block;margin-top:4px;font-size:12px;font-weight:400;opacity:.7}
+.cap{margin:16px 0 0;font-size:15px;color:var(--muted)}
+.cap b{color:var(--ink);font-weight:500}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px}
+.svc p{margin:8px 0 0;color:var(--muted);font-size:16px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border-top:1px solid var(--line)}
+.steps li{counter-increment:s;padding:20px 18px 20px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:28px;color:var(--accent);line-height:1;margin-bottom:10px}
+.steps b{font-weight:500;display:block}
+.steps span{color:var(--muted);font-size:15px}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:40px 32px}
+.contact .big{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:clamp(22px,4.6vw,40px);letter-spacing:-.02em;word-break:break-word}
+.contact p{margin:10px 0 0;color:var(--muted)}
+footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media (max-width:720px){.about{grid-template-columns:1fr}.hero::before{left:-6px}.hero::after{right:-6px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.play{transition:none}}
+@media print{:root:root:root{--paper:#fff;--card:#fff;--ink:#111;--muted:#444;--line:#ccc;--accent:#2457D6;--accent-ink:#fff;--frame:#12161C}nav,.cta{display:none}body{background:#fff}.hero{margin-top:12px;padding:24px 0}section{break-inside:avoid;margin-top:44px}}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Primary">
+<a class="mark" href="#top">Adarsh Shanty</a>
+<ul><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+
+<header class="hero" id="top">
+<h1>Adarsh<br>Shanty</h1>
+<p class="role">Videographer and video editor. I shoot, cut and colour grade videos for social media and YouTube.</p>
+<div class="cta">
+<a class="btn primary" href="#work">Watch my work</a>
+<a class="btn ghost" href="mailto:adarshshanty@gmail.com">Email me</a>
+</div>
+</header>
+
+<section id="about" aria-labelledby="about-h">
+<h2 id="about-h">About</h2>
+<div class="about" style="margin-top:26px">
+<div>
+<p>I shoot and edit videos for a YouTube channel, from planning shots to the final export. I care about clean framing, good sound and colour that looks consistent from one camera to the next.</p>
+<p>I also have a BCA degree and a full stack development background, so I'm comfortable working with web and digital teams, and I use AI tools to plan scripts and captions and to speed up my edits.</p>
+<p>I'm looking for a videographer or video editor role or internship where I can work on real projects and keep learning.</p>
+</div>
+<dl class="facts">
+<div><dt>Based in</dt><dd>Wayanad, Kerala</dd></div>
+<div><dt>Cameras</dt><dd>Sony a6500, iPhone</dd></div>
+<div><dt>Editing</dt><dd>DaVinci Resolve, CapCut</dd></div>
+<div><dt>Formats</dt><dd>9:16, 1:1, 16:9</dd></div>
+<div><dt>Looking for</dt><dd>Roles and internships</dd></div>
+</dl>
+</div>
+</section>
+
+<section id="work" aria-labelledby="work-h">
+<h2 id="work-h">Selected work</h2>
+<p class="lede">Videos I shot and edited for a YouTube channel. Each one opens on YouTube.</p>
+<div class="reel">
+<a class="cut" href="https://youtube.com/shorts/1WBoGUn82s8" target="_blank" rel="noopener">
+<div class="frame v916"><span class="play" aria-hidden="true"></span><span class="watch">Watch on YouTube</span></div>
+<p class="cap"><b>YouTube Short</b> (vertical, 9:16)</p>
+</a>
+<a class="cut" href="https://youtu.be/blX3Nz9R2K4" target="_blank" rel="noopener">
+<div class="frame v169"><span class="play" aria-hidden="true"></span><span class="watch">Watch on YouTube</span></div>
+<p class="cap"><b>YouTube video</b> (16:9)</p>
+</a>
+<a class="cut" href="https://youtu.be/FPLLbzWTfDQ" target="_blank" rel="noopener">
+<div class="frame v169"><span class="play" aria-hidden="true"></span><span class="watch">Watch on YouTube</span></div>
+<p class="cap"><b>YouTube video</b> (16:9)</p>
+</a>
+<a class="cut" href="https://youtu.be/JKsQBwhFzDU" target="_blank" rel="noopener">
+<div class="frame v169"><span class="play" aria-hidden="true"></span><span class="watch">Watch on YouTube</span></div>
+<p class="cap"><b>YouTube video</b> (16:9)</p>
+</a>
+</div>
+</section>
+
+<section id="services" aria-labelledby="svc-h">
+<h2 id="svc-h">What I can do for you</h2>
+<p class="lede">Short-form and promo video, from the shoot to the final file.</p>
+<div class="services">
+<div class="svc"><h3>Shooting</h3><p>Planned shots and clean framing on a mirrorless camera or phone, with attention to light and sound.</p></div>
+<div class="svc"><h3>Editing</h3><p>Reels, Shorts and YouTube videos with tight cuts, transitions, subtitles and motion text.</p></div>
+<div class="svc"><h3>Colour grading</h3><p>Colour correction, LUTs and fixes for colour casts, so footage from different cameras matches.</p></div>
+<div class="svc"><h3>Platform-ready exports</h3><p>Files sized and formatted for Instagram, YouTube and LinkedIn, in 9:16, 1:1 and 16:9.</p></div>
+</div>
+</section>
+
+<section aria-labelledby="proc-h">
+<h2 id="proc-h">How I work</h2>
+<ol class="steps" style="margin-top:26px">
+<li><b>Brief</b><span>Goal, audience and platform</span></li>
+<li><b>Plan</b><span>Shot list and setup</span></li>
+<li><b>Shoot</b><span>Picture and clean audio</span></li>
+<li><b>Edit and grade</b><span>Cut, colour and sound</span></li>
+<li><b>Deliver</b><span>Exports and revisions</span></li>
+</ol>
+</section>
+
+<section id="contact" aria-labelledby="contact-h">
+<div class="contact">
+<h2 id="contact-h">Let's work together</h2>
+<p class="lede" style="margin-bottom:22px">Open to videographer and editor roles and internships. Send me a message for more samples or a trial edit.</p>
+<a class="big" href="mailto:adarshshanty@gmail.com">adarshshanty@gmail.com</a>
+<p><a href="tel:+917306580271">7306580271</a></p>
+</div>
+</section>
+
+<footer>
+<span>Adarsh Shanty</span>
+<span>Wayanad, Kerala</span>
+</footer>
+</main>
+</body>
+</html>
